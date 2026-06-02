@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - O Futuro é Programado</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-leaf"></i> <span class="highlight">Agrinho</span><span class="code-text">_2026</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">O Projeto</a></li>
+                <li><a href="#tecnologia">Tecnologia no Campo</a></li>
+                <li><a href="#programacao">Aprenda a Programar</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção Hero -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Semeando Códigos, <br>Colhendo o <span class="highlight">Futuro</span></h1>
+                <p class="hero-subtitle">Descubra como a programação e a tecnologia estão transformando a agricultura para um futuro mais sustentável e produtivo.</p>
+                <div class="hero-buttons">
+                    <a href="#sobre" class="btn btn-primary">Conhecer o Projeto</a>
+                    <a href="#programacao" class="btn btn-secondary"><i class="fas fa-code"></i> Iniciar Jornada</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Imagem será inserida via CSS -->
+            </div>
+        </section>
+
+        <!-- Seção Sobre -->
+        <section id="sobre" class="about section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>O Projeto <span class="highlight">Agrinho 2026</span></h2>
+                    <p>Conectando a tradição do campo com a inovação do mundo digital.</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <h3>Agricultura 4.0</h3>
+                        <p>O Agrinho 2026 traz um foco especial na tecnologia e programação aplicadas ao agronegócio. Nosso objetivo é mostrar aos jovens como as linhas de código podem otimizar o plantio, economizar recursos hídricos e garantir uma colheita mais sustentável.</p>
+                        <ul class="features-list">
+                            <li><i class="fas fa-check-circle"></i> Sustentabilidade Inteligente</li>
+                            <li><i class="fas fa-check-circle"></i> Inovação no Campo</li>
+                            <li><i class="fas fa-check-circle"></i> Educação Tecnológica</li>
+                        </ul>
+                    </div>
+                    <div class="about-img-container">
+                        <img src="img/agro-tech.jpg" alt="Tecnologia na Agricultura" class="rounded-img shadow">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Tecnologia -->
+        <section id="tecnologia" class="tech section-padding bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2><span class="highlight">Tecnologia</span> no Campo</h2>
+                    <p>Como o código se transforma em soluções reais para a agricultura.</p>
+                </div>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-icon">
+                            <i class="fas fa-drone"></i>
+                        </div>
+                        <h3>Drones e Monitoramento</h3>
+                        <p>Uso de algoritmos para mapear plantações, identificar pragas e analisar a saúde do solo com precisão milimétrica.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <h3>Irrigação Inteligente</h3>
+                        <p>Sistemas automatizados via IoT (Internet das Coisas) que calculam a quantidade exata de água necessária, evitando desperdícios.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Análise de Dados</h3>
+                        <p>Big Data e Machine Learning prevendo condições climáticas e determinando o melhor momento para plantio e colheita.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Programação -->
+        <section id="programacao" class="coding section-padding">
+            <div class="container">
+                <div class="coding-wrapper">
+                    <div class="coding-content">
+                        <h2>Sua primeira <span class="highlight">Semente Digital</span></h2>
+                        <p>A programação é como plantar: você escreve o código (semente), cuida para não ter erros (rega), e depois vê o resultado funcionar (colheita).</p>
+                        <div class="code-window">
+                            <div class="code-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <span class="file-name">agrinho.js</span>
+                            </div>
+                            <pre><code><span class="keyword">function</span> <span class="function">iniciarPlantio</span>(semente, agua) {
+  <span class="keyword">if</span> (agua === <span class="string">'ideal'</span> && semente === <span class="string">'boa qualidade'</span>) {
+    <span class="keyword">return</span> <span class="string">'Colheita de Sucesso no Agrinho 2026!'</span>;
+  } <span class="keyword">else</span> {
+    <span class="keyword">return</span> <span class="string">'Ajuste os parâmetros.'</span>;
+  }
+}
+
+<span class="comment">// Executando o futuro</span>
+console.<span class="method">log</span>(iniciarPlantio(<span class="string">'boa qualidade'</span>, <span class="string">'ideal'</span>));</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Contato -->
+        <section id="contato" class="contact section-padding bg-dark">
+            <div class="container">
+                <div class="section-header text-white">
+                    <h2>Junte-se ao <span class="highlight">Futuro</span></h2>
+                    <p>Tem dúvidas ou quer participar do projeto? Entre em contato.</p>
+                </div>
+                <div class="contact-form-container">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder="Seu Nome">
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder="Seu E-mail">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="5" required placeholder="Sua Mensagem"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Mensagem <i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-leaf"></i> <span class="highlight">Agrinho</span><span class="code-text">_2026</span>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p class="copyright">&copy; 2026 Projeto Agrinho. Desenvolvido com <i class="fas fa-heart" style="color: #e74c3c;"></i> e código.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

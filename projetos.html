@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projetos Práticos - Agrinho 2026</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-leaf"></i> <span class="highlight">Agrinho</span><span class="code-text">_2026</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#sobre">O Projeto</a></li>
+                <li><a href="conceitos.html">Conceitos</a></li>
+                <li><a href="projetos.html">Projetos</a></li>
+                <li><a href="index.html#contato">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main style="margin-top: 100px;">
+        <!-- Hero Projetos -->
+        <section class="hero-projetos" style="height: 50vh; background: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%); color: white; display: flex; align-items: center; padding: 0 5%;">
+            <div class="container" style="width: 100%;">
+                <h1 style="font-size: 3rem; margin-bottom: 20px;">Projetos <span class="highlight" style="color: #fdd835;">Práticos</span></h1>
+                <p style="font-size: 1.1rem; opacity: 0.9; max-width: 600px;">Coloque a mão na massa! Veja como a programação resolve problemas reais da agricultura.</p>
+            </div>
+        </section>
+
+        <!-- Projetos -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="projetos-grid">
+                    <!-- Projeto 1 -->
+                    <div class="projeto-card">
+                        <div class="projeto-header">
+                            <div class="projeto-icon">
+                                <i class="fas fa-tint"></i>
+                            </div>
+                            <h3>Sistema de Irrigação Inteligente</h3>
+                        </div>
+                        <p class="projeto-desc">Um programa que monitora a umidade do solo e ativa automaticamente o sistema de irrigação quando necessário.</p>
+                        <div class="projeto-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">IoT</span>
+                            <span class="tech-tag">Sensores</span>
+                        </div>
+                        <div class="projeto-code">
+                            <strong>Conceitos:</strong> Condicionais, Loops, APIs
+                        </div>
+                        <button class="btn btn-primary btn-small" onclick="toggleDetails('projeto1')">Ver Detalhes</button>
+                        <div id="projeto1" class="projeto-details" style="display: none; margin-top: 15px;">
+                            <p><strong>Objetivo:</strong> Economizar água e garantir que as plantas recebam a quantidade ideal de irrigação.</p>
+                            <p><strong>Como funciona:</strong> Sensores de umidade enviam dados a cada 30 minutos. Se a umidade cair abaixo de 40%, o sistema liga automaticamente.</p>
+                            <p><strong>Resultado esperado:</strong> Redução de 30% no consumo de água com aumento de 15% na produtividade.</p>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 2 -->
+                    <div class="projeto-card">
+                        <div class="projeto-header">
+                            <div class="projeto-icon">
+                                <i class="fas fa-bug"></i>
+                            </div>
+                            <h3>Detector de Pragas com IA</h3>
+                        </div>
+                        <p class="projeto-desc">Aplicação que analisa imagens de plantas e identifica automaticamente a presença de pragas ou doenças.</p>
+                        <div class="projeto-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Machine Learning</span>
+                            <span class="tech-tag">Visão Computacional</span>
+                        </div>
+                        <div class="projeto-code">
+                            <strong>Conceitos:</strong> Arrays, Objetos, Funções
+                        </div>
+                        <button class="btn btn-primary btn-small" onclick="toggleDetails('projeto2')">Ver Detalhes</button>
+                        <div id="projeto2" class="projeto-details" style="display: none; margin-top: 15px;">
+                            <p><strong>Objetivo:</strong> Detectar pragas rapidamente antes que causem danos significativos.</p>
+                            <p><strong>Como funciona:</strong> O agricultor tira uma foto da planta e envia. A IA analisa e identifica o tipo de praga.</p>
+                            <p><strong>Resultado esperado:</strong> Redução de 50% nas perdas por pragas e menor uso de pesticidas.</p>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 3 -->
+                    <div class="projeto-card">
+                        <div class="projeto-header">
+                            <div class="projeto-icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <h3>Previsão de Clima Agrícola</h3>
+                        </div>
+                        <p class="projeto-desc">Dashboard que coleta dados meteorológicos e prevê condições ideais para plantio e colheita.</p>
+                        <div class="projeto-tech">
+                            <span class="tech-tag">HTML/CSS</span>
+                            <span class="tech-tag">APIs de Clima</span>
+                            <span class="tech-tag">Gráficos</span>
+                        </div>
+                        <div class="projeto-code">
+                            <strong>Conceitos:</strong> Requisições HTTP, JSON, Visualização de Dados
+                        </div>
+                        <button class="btn btn-primary btn-small" onclick="toggleDetails('projeto3')">Ver Detalhes</button>
+                        <div id="projeto3" class="projeto-details" style="display: none; margin-top: 15px;">
+                            <p><strong>Objetivo:</strong> Ajudar agricultores a tomar decisões baseadas em dados climáticos precisos.</p>
+                            <p><strong>Como funciona:</strong> Integra APIs de previsão do tempo e histórico climático para sugerir datas ideais.</p>
+                            <p><strong>Resultado esperado:</strong> Aumento de 20% na eficiência de plantio e colheita.</p>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 4 -->
+                    <div class="projeto-card">
+                        <div class="projeto-header">
+                            <div class="projeto-icon">
+                                <i class="fas fa-chart-bar"></i>
+                            </div>
+                            <h3>Gestor de Produtividade</h3>
+                        </div>
+                        <p class="projeto-desc">Aplicação web que registra dados de produção, calcula ROI e gera relatórios detalhados.</p>
+                        <div class="projeto-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">SQL</span>
+                            <span class="tech-tag">Relatórios</span>
+                        </div>
+                        <div class="projeto-code">
+                            <strong>Conceitos:</strong> Banco de Dados, CRUD, Cálculos
+                        </div>
+                        <button class="btn btn-primary btn-small" onclick="toggleDetails('projeto4')">Ver Detalhes</button>
+                        <div id="projeto4" class="projeto-details" style="display: none; margin-top: 15px;">
+                            <p><strong>Objetivo:</strong> Fornecer visibilidade completa sobre a produtividade e lucratividade da fazenda.</p>
+                            <p><strong>Como funciona:</strong> Registra custos, produção e vendas. Gera gráficos e relatórios automaticamente.</p>
+                            <p><strong>Resultado esperado:</strong> Melhor controle financeiro e identificação de oportunidades de otimização.</p>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 5 -->
+                    <div class="projeto-card">
+                        <div class="projeto-header">
+                            <div class="projeto-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3>Drone Autônomo de Monitoramento</h3>
+                        </div>
+                        <p class="projeto-desc">Programa que controla um drone para mapear plantações, coletar dados e gerar mapas de calor.</p>
+                        <div class="projeto-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Robotics</span>
+                            <span class="tech-tag">Processamento de Imagem</span>
+                        </div>
+                        <div class="projeto-code">
+                            <strong>Conceitos:</strong> Loops, Condicionais, Integração de Hardware
+                        </div>
+                        <button class="btn btn-primary btn-small" onclick="toggleDetails('projeto5')">Ver Detalhes</button>
+                        <div id="projeto5" class="projeto-details" style="display: none; margin-top: 15px;">
+                            <p><strong>Objetivo:</strong> Monitorar grandes áreas de forma eficiente e rápida.</p>
+                            <p><strong>Como funciona:</strong> O drone segue uma rota programada, coleta imagens e dados de sensores.</p>
+                            <p><strong>Resultado esperado:</strong> Cobertura de 100 hectares em 2 horas com dados precisos.</p>
+                        </div>
+                    </div>
+
+                    <!-- Projeto 6 -->
+                    <div class="projeto-card">
+                        <div class="projeto-header">
+                            <div class="projeto-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h3>App Mobile para Agricultores</h3>
+                        </div>
+                        <p class="projeto-desc">Aplicativo mobile que centraliza todas as informações da fazenda em um único lugar.</p>
+                        <div class="projeto-tech">
+                            <span class="tech-tag">React Native</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Notificações</span>
+                        </div>
+                        <div class="projeto-code">
+                            <strong>Conceitos:</strong> Desenvolvimento Mobile, APIs, Sincronização
+                        </div>
+                        <button class="btn btn-primary btn-small" onclick="toggleDetails('projeto6')">Ver Detalhes</button>
+                        <div id="projeto6" class="projeto-details" style="display: none; margin-top: 15px;">
+                            <p><strong>Objetivo:</strong> Levar informações críticas da fazenda para a palma da mão do agricultor.</p>
+                            <p><strong>Como funciona:</strong> Sincroniza com sensores, envia alertas e permite controle remoto.</p>
+                            <p><strong>Resultado esperado:</strong> Resposta mais rápida a problemas e melhor tomada de decisão.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="section-padding bg-light">
+            <div class="container">
+                <div style="text-align: center;">
+                    <h2>Pronto para começar?</h2>
+                    <p style="margin: 20px 0 30px; color: var(--text-light);">Escolha um projeto e comece sua jornada como programador agrário.</p>
+                    <a href="index.html#contato" class="btn btn-primary">Entrar em Contato</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-leaf"></i> <span class="highlight">Agrinho</span><span class="code-text">_2026</span>
+                </div>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+                <p class="copyright">&copy; 2026 Projeto Agrinho. Desenvolvido com <i class="fas fa-heart" style="color: #e74c3c;"></i> e código.</p>
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        .projetos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .projeto-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .projeto-card:hover {
+            transform: translateY(-8px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .projeto-header {
+            padding: 30px 25px 20px;
+            background: linear-gradient(135deg, rgba(46, 125, 50, 0.05), rgba(13, 71, 161, 0.05));
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        .projeto-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        .projeto-header h3 {
+            margin: 0;
+            font-size: 1.3rem;
+        }
+
+        .projeto-desc {
+            padding: 20px 25px;
+            color: var(--text-light);
+            flex-grow: 1;
+        }
+
+        .projeto-tech {
+            padding: 0 25px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .tech-tag {
+            background-color: rgba(46, 125, 50, 0.1);
+            color: var(--primary-color);
+            padding: 4px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .projeto-code {
+            padding: 15px 25px;
+            background-color: #f9f9f9;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            border-top: 1px solid #eee;
+        }
+
+        .projeto-details {
+            padding: 0 25px;
+            background-color: #fafafa;
+            border-top: 1px solid #eee;
+            animation: slideDown 0.3s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                max-height: 0;
+            }
+            to {
+                opacity: 1;
+                max-height: 500px;
+            }
+        }
+
+        .projeto-details p {
+            margin: 10px 0;
+            font-size: 0.9rem;
+            color: var(--text-light);
+        }
+
+        .btn-small {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+            margin: 20px 25px;
+            width: calc(100% - 50px);
+        }
+    </style>
+
+    <script>
+        function toggleDetails(id) {
+            const element = document.getElementById(id);
+            element.style.display = element.style.display === 'none' ? 'block' : 'none';
+        }
+    </script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
